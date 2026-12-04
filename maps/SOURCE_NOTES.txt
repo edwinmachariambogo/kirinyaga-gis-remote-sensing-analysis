@@ -1,0 +1,18 @@
+KIRINYAGA COUNTY GIS & REMOTE SENSING PORTFOLIO MAPS
+Source: CLIMATE CHANGE PART 1,2,3 report uploaded by the project author.
+All image files below were extracted from embedded figures in the submitted report; no trial exports were used.
+
+Study_Area/Kirinyaga_Study_Area_Location_Map.jpg — Location and administrative extent map; report page 3
+Climate/Kirinyaga_Temperature_Distribution_2000.jpg — Temperature distribution 2000; report page 12
+Climate/Kirinyaga_Temperature_Distribution_2010.jpg — Temperature distribution 2010; report page 13
+Climate/Kirinyaga_Temperature_Distribution_2020.jpg — Temperature distribution 2020; report page 14
+LULC/Kirinyaga_LULC_Comparison_1995_2005_2015_2025.jpg — Four-period LULC comparison; report page 31, Figure 4.1
+LULC/Kirinyaga_Land_Cover_Transition_Map.jpg — Land-cover transition map; report page 34, Figure 4.4
+NDVI/Kirinyaga_NDVI_1995.jpg — NDVI vegetation map 1995; report page 35, Figure 4.5a
+NDVI/Kirinyaga_NDVI_2005.jpg — NDVI vegetation map 2005; report page 35, Figure 4.5a
+NDVI/Kirinyaga_NDVI_2015.jpg — NDVI vegetation map 2015; report page 35, Figure 4.5b
+NDVI/Kirinyaga_NDVI_2025.jpg — NDVI vegetation map 2025; report page 35, Figure 4.5b
+NDVI/Kirinyaga_Vegetation_Change_Classification.jpg — Vegetation-change classification map; report page 37, Figure 4.7
+Impact_Assessment/Kirinyaga_Water_Resources_Impact_Map.jpg — Water resources impact map; report page 37, Figure 4.8A
+Impact_Assessment/Kirinyaga_Agricultural_Impact_Map.jpg — Agricultural impact map; report page 37, Figure 4.8B
+Impact_Assessment/Kirinyaga_Biodiversity_Impact_Map.jpg — Biodiversity impact map; report page 37, Figure 4.8C
